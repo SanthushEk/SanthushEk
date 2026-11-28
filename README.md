@@ -143,9 +143,6 @@ BSc (Hons) Cloud Computing, SLTC Research University (2021 - 2025)
 </tr>
 </table>
 
-<!-- Activity graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SanthushEk&bg_color=0D1117&color=c9d1d9&line=33CDCC&point=ffffff&area=true&area_color=33CDCC&title_color=33CDCC&hide_border=true&custom_title=Contribution%20activity%20(last%2031%20days)" width="100%" alt="Contribution activity graph" />
-
 <!-- Trophies -->
 <img src="https://github-profile-trophy.vercel.app/?username=SanthushEk&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=7" width="100%" alt="GitHub trophies" />
 
