@@ -109,6 +109,25 @@ BSc (Hons) Cloud Computing, SLTC Research University (2021 - 2025)
 
 <div align="center">
 
+<!-- By the numbers: commits, PRs, merged PRs, reviews, issues, discussions, repos contributed to -->
+<h3>📈 By the Numbers</h3>
+
+<table>
+<tr>
+<td width="50%" align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=SanthushEk&custom_title=All-time%20activity&show_icons=true&include_all_commits=true&count_private=true&hide_rank=true&show=prs_merged,prs_merged_percentage,reviews,discussions_started,discussions_answered&line_height=26&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=33CDCC&icon_color=33CDCC&text_color=c9d1d9&card_width=420" width="100%" alt="All-time commits, pull requests, reviews, issues and repositories contributed to" />
+</td>
+<td width="50%" align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=SanthushEk&custom_title=This%20year%20(2026)&commits_year=2026&show_icons=true&count_private=true&hide_rank=true&show=prs_merged,reviews&line_height=26&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=33CDCC&icon_color=33CDCC&text_color=c9d1d9&card_width=420" width="100%" alt="Commits, pull requests and contributions this year" />
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SanthushEk&theme=github_dark" width="60%" alt="Total stars, commits, pull requests, issues and repositories contributed to" />
+</td>
+</tr>
+</table>
+
 <!-- Overview: contributions calendar + totals -->
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SanthushEk&theme=github_dark" width="100%" alt="Profile overview" />
 
